@@ -94,6 +94,10 @@ ________________________________________
 **Digrammatic Representation of the Process to be followed is as shown below :**
 ![Process](https://user-images.githubusercontent.com/33835459/39711316-09db6e06-523d-11e8-8975-175ccc03622d.png)
 
+**Phase 1 - Step 1: DNIF Installation User Guideline**
+Refer the following steps to install DNIF as shown in detail below:
+![](https://user-images.githubusercontent.com/33835459/40282652-2fb56cbe-5c90-11e8-80a9-8f84c934315d.png)
+
 **Identification of Key Indicators in the Dataset**
 
 <table class="tg">
