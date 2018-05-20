@@ -52,8 +52,16 @@ The project will be executed in 2 phases:
 **Step 1:**  
 Understand DNIF platform and how it works: https://dnif.it/how-it-works.html </br>
 Installing and getting started with DNIF: https://dnif.it/docs/guides/getting-started/  </br>
+
+Please refer below Github wiki Page for in detail for reference:</br>
+https://github.com/dnif/SOC18-genesis/wiki/Installation-Process-of-DNIF</br>
+
 **Step 2:**  
 Research different data-sets available and choose a data-set from area of interest.	For testing purpose, choose a static data set and it should have required parameters and should follow json, csv or excel format or can be fetched using web scrapping code.  
+
+Please refer below Github wiki Page for in detail for reference:</br>  
+https://github.com/dnif/SOC18-genesis/wiki/Research-on-Various-Datasets---Static-and-Dynamic-Datasets</br>
+
 **Step 3:**  
 Upload the data-set to the data store of DNIF; refer the guidelines mentioned on the website.  
 **Step 4**  
@@ -93,10 +101,6 @@ ________________________________________
  
 **Digrammatic Representation of the Process to be followed is as shown below :**
 ![Process](https://user-images.githubusercontent.com/33835459/39711316-09db6e06-523d-11e8-8975-175ccc03622d.png)
-
-**Phase 1 - Step 1: DNIF Installation User Guideline** </br>
-Refer the following steps to install DNIF as shown in detail below:
-![](https://user-images.githubusercontent.com/33835459/40282652-2fb56cbe-5c90-11e8-80a9-8f84c934315d.png)
 
 **Identification of Key Indicators in the Dataset**
 
