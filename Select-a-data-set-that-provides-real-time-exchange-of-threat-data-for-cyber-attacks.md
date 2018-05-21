@@ -47,3 +47,6 @@ Though these steps may hinder some attacks, for persistent hackers, it may just 
 While not all cyber attacks can be thwarted, we can make it more difficult for them to follow through with malicious activity.
 
 Hence we can concur that, the best way to detect a bruteforce attack is by proper analysis and user sensitivity or attentiveness towards cyber hygiene.
+Following is a screenshot showing the dataset
+
+![image](https://user-images.githubusercontent.com/37012140/40290830-7484ed08-5cde-11e8-8414-d9f8697ddb75.png)
