@@ -15,13 +15,6 @@ Following are some good datasources for reference as well which the team up with
 7. https://www.symantec.com/security-center/threats</br>
 8. https://blackhat.directory/statistics</br>
 9. http://www.malwaredomainlist.com/hostslist/zeus.xml</br>
-
-Upon discussion we were able to understand that upon multiple type of attacks in the present cyberworld, bruteforce attacks / dictionary attacks are one of the most troublesome and most puny attack in front of the cyberworld.
-Hence, we have chosen the database : http://bruteforcers.net </br>
-as our database. This datasource simply provides us data based on the bruteforce attacks which has been made to the specific network.
-
-<p align="center"> <a href="https://www.youtube.com/watch?v=BM45k0meXkE" target="_blank"><img src="http://img.youtube.com/vi/BM45k0meXkE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" align="center" /></a></p>
 10. http://sanyalnet-cloud-vps.freeddns.org/mirai-ips.txt</br>
 11. https://secure.dshield.org/ipsascii.html</br>
 12. https://isc.sans.edu/api/<br>
@@ -30,5 +23,9 @@ alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" align="center" />
 
 </hr>
 
-After brainstorming and proper analysis of the datasources.
-We have decided to go with http://bruteforcers.net/ .
+Upon discussion we were able to understand that upon multiple type of attacks in the present cyberworld, bruteforce attacks / dictionary attacks are one of the most troublesome and most puny attack in front of the cyberworld.
+Hence, we have chosen the database : http://bruteforcers.net </br>
+as our database. This datasource simply provides us data based on the bruteforce attacks which has been made to the specific network.
+
+<p align="center"> <a href="https://www.youtube.com/watch?v=BM45k0meXkE" target="_blank"><img src="http://img.youtube.com/vi/BM45k0meXkE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" align="center" /></a></p>
