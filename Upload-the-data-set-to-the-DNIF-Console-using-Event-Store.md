@@ -1,6 +1,10 @@
 <h1>Event Store<h1></br>
 <p> Event Store is used in DNIF in order to manually upload data using static files in formats like. json, .csv, .xls and .xlsx and thus carry out further analysis created event store, thus enabling the user to create queries, make useful reports, create and visualize data using dashboard as well.</p>
 
+
+<p align="center"> <a href="https://www.youtube.com/watch?v=WNpYoHPZABc" target="_blank"><img src="http://img.youtube.com/vi/WNpYoHPZABc/0.jpg" 
+alt="Upload" width="360" height="280" border="10" align="center" /></a></p>
+
 <h2>Steps to upload data using Event Store</h2></br>
 
 #### Step 1: Login using DNIF Console at [https://go.dnif.it/](https://go.dnif.it/) </br>
