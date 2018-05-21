@@ -12,3 +12,6 @@ To forward the APIs data to DNIF we must first make sure that the data is in the
 This Data is then stored and suitable queries can be fired in order to analyze the data from the APIs.
 For Example,
 There is an API which provides information about the air pollution along with the geographical details of a particular location, with this information we could represent relevant data regarding the pollution in a map.
+
+
+{Reference:  DNIFHQ Google Group}
