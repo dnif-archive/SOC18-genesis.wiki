@@ -23,9 +23,14 @@ Following are some good datasources for reference as well which the team up with
 
 </hr>
 
-Upon discussion, we were able to understand that upon multiple types of attacks in the present cyberworld, brute-force attacks/dictionary attacks are one of the most troublesome and most puny attacks in front of the cyberworld.
-Hence, we have chosen the database: http://bruteforcers.net </br>
-as our database. This datasource simply provides us data based on the bruteforce attacks which have been made to the specific network.
+Upon discussion, we were able to understand that upon multiple types of attacks in the present cyberworld, brute-force attacks/dictionary attacks are one of the most troublesome and most puny attacks in front of the cyberworld. </br>
 
 <p align="center"> <a href="https://www.youtube.com/watch?v=BM45k0meXkE" target="_blank"><img src="http://img.youtube.com/vi/BM45k0meXkE/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" align="center" /></a></p>
+</br>
+Hence, we have chosen the database: http://bruteforcers.net </br>
+as our database. This datasource simply provides us data based on the bruteforce attacks which have been made to the specific network. Following is a screenshot showing the dataset
+
+![image](https://user-images.githubusercontent.com/37012140/40290830-7484ed08-5cde-11e8-8414-d9f8697ddb75.png)
+
+
