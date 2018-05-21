@@ -39,3 +39,9 @@
     <td class="tg-baqh">Organization from which the attack originated.</td>
   </tr>
 </table>
+
+
+### Simple steps used for Data analysis:
+
+<p align="center"> <a href="https://www.youtube.com/watch?v=WMFoDXNqpyo" target="_blank"><img src="http://img.youtube.com/vi/WMFoDXNqpyo/0.jpg" 
+alt="Analysis" width="360" height="280" border="10" align="center" /></a></p>
