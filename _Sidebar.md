@@ -7,6 +7,6 @@
 > >  #### [Step 4: Identification of Key Indicators](https://github.com/dnif/SOC18-genesis/wiki/Identification-of-Key-Indicators)
 > ### [PHASE 2}
 > > #### [Step 1: Select a data set that provides real time exchange of threat data for cyber attacks](https://github.com/dnif/SOC18-genesis/wiki/Select-a-data-set-that-provides-real-time-exchange-of-threat-data-for-cyber-attacks)
-> > >  [Choose a real-time data-set (csv, excel or json) or fetch it using web-scraping code](https://github.com/dnif/SOC18-genesis/wiki/Choose-a-real-time-data-set-(csv,-excel-or-json)-or-fetch-it-using-web-scraping-code-%5BCODE-Explanation%5D)
+> > >  [Choose a real-time data-set (csv, excel or json) or fetch it using web-scraping code [CODE Explanation]](https://github.com/dnif/SOC18-genesis/wiki/Choose-a-real-time-data-set-(csv,-excel-or-json)-or-fetch-it-using-web-scraping-code-%5BCODE-Explanation%5D)
 > > #### [Step 2: Connector/API code is required while uploading the data-set to DNIF.](https://github.com/dnif/SOC18-genesis/wiki/The-real-time-data-should-be-fed-to-DNIF.-Connector-API-code-is-required-while-uploading-the-data-set-to-DNIF)
 > > #### [Step 3: Identify key parameters to raise alerts on the dashboard by performing queries and data analysis.](https://github.com/dnif/SOC18-genesis/wiki/Identify-key-parameters-to-raise-alerts-on-the-dashboard-by-performing-queries-and-data-analysis)
