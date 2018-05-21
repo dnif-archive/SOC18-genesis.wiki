@@ -1,3 +1,5 @@
+
+***
 ## [Home](https://github.com/dnif/SOC18-genesis/wiki)
 ## [PHASE 1]
 ## [Step 1: DNIF Installation Process](https://github.com/dnif/SOC18-genesis/wiki/Installation-Process-of-DNIF)
