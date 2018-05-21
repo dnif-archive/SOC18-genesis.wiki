@@ -26,7 +26,10 @@ Process: -
 >5)	Enable Scheduler
 >>a)	Schedule
 
-![image](https://user-images.githubusercontent.com/37012140/40293412-78ec4502-5cee-11e8-9a66-b2164690f4de.png)
+
+<p align="center">
+  <img width="500" height="500" src="https://user-images.githubusercontent.com/37012140/40293412-78ec4502-5cee-11e8-9a66-b2164690f4de.png">
+</p>
 
 
 
