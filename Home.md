@@ -65,7 +65,8 @@ The project will be executed in 2 phases:
 > > Upload the data-set to the data store of DNIF; refer the guidelines mentioned on the website.  
 > > **Step 4**  
 > > Identify key parameters for the uploaded data-sets, perform queries to raise the alerts specific to domain of business and create dash board.  
-> >  
+> >  **Step 5**
+> > Create Dashboard using identified key parameters.
 
 
 
