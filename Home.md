@@ -1,7 +1,6 @@
 Welcome to the SOC18-genesis wiki!
-# SOC18-genesis
-Summer Of Code (SOC) - 2018, Genesis.  
-## **Project Name: Genesis**  
+
+#Summer Of Code (SOC) - 2018, Genesis.   
 ________________________________________  
 **Project Description**
 
@@ -47,40 +46,40 @@ As per the need of posting the data we also used certain tools like Postman to P
 
 The project will be executed in 2 phases:
 
-**Phase 1**
+> **Phase 1**
 
-**Step 1:**  
-Understand DNIF platform and how it works: https://dnif.it/how-it-works.html </br>
-Installing and getting started with DNIF: https://dnif.it/docs/guides/getting-started/  </br>
+> > **Step 1:**  
+> > Understand DNIF platform and how it works: https://dnif.it/how-it-works.html </br>
+> > Installing and getting started with DNIF: https://dnif.it/docs/guides/getting-started/  </br>
 
-Please refer below Github wiki Page for in detail for reference:</br>
-https://github.com/dnif/SOC18-genesis/wiki/Installation-Process-of-DNIF</br>
+> > Please refer below Github wiki Page for in detail for reference:</br>
+> > https://github.com/dnif/SOC18-genesis/wiki/Installation-Process-of-DNIF</br>
 
-**Step 2:**  
-Research different data-sets available and choose a data-set from area of interest.	For testing purpose, choose a static data set and it should have required parameters and should follow json, csv or excel format or can be fetched using web scrapping code.  
+> > **Step 2:**  
+> > Research different data-sets available and choose a data-set from area of interest.	For testing purpose, choose a static data set and it should have required parameters and should follow json, csv or excel format or can be fetched using web scrapping code.  
 
-Please refer below Github wiki Page for in detail for reference:</br>  
-https://github.com/dnif/SOC18-genesis/wiki/Research-on-Various-Datasets---Static-and-Dynamic-Datasets</br>
+> > Please refer below Github wiki Page for in detail for reference:</br>  
+> > https://github.com/dnif/SOC18-genesis/wiki/Research-on-Various-Datasets---Static-and-Dynamic-Datasets</br>
 
-**Step 3:**  
-Upload the data-set to the data store of DNIF; refer the guidelines mentioned on the website.  
-**Step 4**  
-Identify key parameters for the uploaded data-sets, perform queries to raise the alerts specific to domain of business and create dash board.  
-In order to raise alerts you need to configure SMTP server details: https://dnif.it/docs/guides/tutorials/configuring-smtp-in-docker.html  
- 
-
+> > **Step 3:**  
+> > Upload the data-set to the data store of DNIF; refer the guidelines mentioned on the website.  
+> > **Step 4**  
+> > Identify key parameters for the uploaded data-sets, perform queries to raise the alerts specific to domain of business and create dash board.  
+> >  
 
 
 
 
-**Phase 2**
 
-**Step 1:**  
-Select a data-set that provides real time exchange of threat data for cyber-attacks. Choose a real-time data-set (csv, excel or json) or fetch it using web-scraping code.  
-**Step 2:**  
-The real-time data should be fed to DNIF. Connector/API code is required while uploading the data-set to DNIF.  
-**Step 3:**  
-Identify key parameters of the datacollected on the dashboard by performing queries and data analysis  
+> **Phase 2**
+
+> > **Step 1:**  
+> > Select a data-set that provides real time exchange of threat data for cyber-attacks. Choose a real-time data-set (csv, excel or json) or fetch it using web-scraping code.  
+> > **Step 2:**  
+> > The real-time data should be fed to DNIF. Connector/API code is required while uploading the data-set to DNIF.  
+> > **Step 3:**  
+> > Identify key parameters of the datacollected on the dashboard by performing queries and data analysis  
+
 
  
 **Digrammatic Representation of the Process to be followed is as shown below :**
@@ -90,8 +89,3 @@ Identify key parameters of the datacollected on the dashboard by performing quer
 <p align="center"> <a href="https://www.youtube.com/watch?v=05JhwxznOmg" target="_blank"><img src="http://img.youtube.com/vi/05JhwxznOmg/0.jpg" 
 alt="Roadmap-Team Genesis" width="360" height="280" border="10" align="center" /></a></p>
 
-
-
-**Research, Standards and Books**
-
-All kinds of reading material about Threat Intelligence, data analysis, cyber analytics; includes (scientific) research and whitepapers.
