@@ -82,66 +82,16 @@ The real-time data should be fed to DNIF. Connector/API code is required while u
 **Step 3:**  
 Identify key parameters of the datacollected on the dashboard by performing queries and data analysis  
 
-**Research, Standards and Books**
-
-All kinds of reading material about Threat Intelligence, data analysis, cyber analytics; includes (scientific) research and whitepapers.
-
-[**Data Driven Security**](http://index-of.es/Varios/Jay%20Jacobs,%20Bob%20Rudis-Data-Driven%20Security_%20Analysis,%20Visualization%20and%20Dashboards-Wiley%20(2014).pdf)
---- |
-Uncover hidden patterns of data and respond with countermeasures. Security professionals need all the tools at their disposal to increase their visibility in order to prevent security breaches and attacks. This careful guide explores two of the most powerful data analysis and visualization. You'll soon understand how to gather feedback, measure the effectiveness of your security methods, and make better decisions.
-	
-
-
-
-
-
-
-
-________________________________________
  
 **Digrammatic Representation of the Process to be followed is as shown below :**
 ![Process](https://user-images.githubusercontent.com/33835459/39711316-09db6e06-523d-11e8-8975-175ccc03622d.png)
 
-**Identification of Key Indicators in the Dataset**
 
-<table class="tg">
-  <tr>
-    <th class="tg-baqh" colspan="3">Key Indicators</th>
-  </tr>
-  <tr>
-    <th class="tg-baqh">Sr No.</th>
-    <th class="tg-baqh">Key Indicators</th>
-    <th class="tg-baqh">Description</th>
-  </tr>
-  <tr>
-    <td class="tg-baqh">1.</td>
-    <td class="tg-baqh">Internal ID</td>
-    <td class="tg-baqh">	Indicates a unique identification for each bruteforce attack in the network originating from a given IP Address from a specific location.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">2.</td>
-    <td class="tg-baqh">Date</td>
-    <td class="tg-baqh">Indicates  Current Date of the originated attack.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">3.</td>
-    <td class="tg-baqh">IP Address</td>
-    <td class="tg-baqh">Source IP Address for the Identified attack on the network.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">4.</td>
-    <td class="tg-baqh">Type</td>
-    <td class="tg-baqh">Type of the server in the Network.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">5.</td>
-    <td class="tg-baqh">Country</td>
-    <td class="tg-baqh">Country from which the attack originated.</td>
-  </tr>
-  <tr>
-    <td class="tg-baqh">6.</td>
-    <td class="tg-baqh">Organization</td>
-    <td class="tg-baqh">Organization from which the attack originated.</td>
-  </tr>
-</table>
+<p align="center"> <a href="https://www.youtube.com/watch?v=05JhwxznOmg" target="_blank"><img src="http://img.youtube.com/vi/05JhwxznOmg/0.jpg" 
+alt="Roadmap-Team Genesis" width="360" height="280" border="10" align="center" /></a></p>
 
+
+
+**Research, Standards and Books**
+
+All kinds of reading material about Threat Intelligence, data analysis, cyber analytics; includes (scientific) research and whitepapers.
