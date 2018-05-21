@@ -80,7 +80,7 @@ Select a data-set that provides real time exchange of threat data for cyber-atta
 **Step 2:**  
 The real-time data should be fed to DNIF. Connector/API code is required while uploading the data-set to DNIF.  
 **Step 3:**  
-Identify key parameters to raise alerts on the dashboard by performing queries and data analysis.  
+Identify key parameters of the datacollected on the dashboard by performing queries and data analysis  
 
 **Research, Standards and Books**
 
