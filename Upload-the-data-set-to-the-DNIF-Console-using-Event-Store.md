@@ -3,11 +3,11 @@
 
 <h2>Steps to upload data using Event Store</h2></br>
 
-<p><b>Step 1: Login using DNIF Console at https://go.dnif.it/</b></br>
+#### Step 1: Login using DNIF Console at [https://go.dnif.it/](https://go.dnif.it/) </br>
 
 ![1](https://user-images.githubusercontent.com/33835459/40284861-a8e9c392-5cb2-11e8-81e8-69b5b847b0b3.png)
 <p>
-<b>Step2: Once logged in to the DNIF Console, check for connection setup for the repository under the Connections option available under “Management” Tab as shown below.<b></br>
+<b>Step 2: Once logged in to the DNIF Console, check for connection setup for the repository under the Connections option available under “Management” Tab as shown below.<b></br>
 
 ![2](https://user-images.githubusercontent.com/33835459/40284865-adaca8ae-5cb2-11e8-9ef5-95e6ff0408ea.png)
 
