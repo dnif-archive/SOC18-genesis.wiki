@@ -1,7 +1,7 @@
 Welcome to the SOC18-genesis wiki!
 
-#Summer Of Code (SOC) - 2018, Genesis.   
-________________________________________  
+# Summer Of Code (SOC) - 2018, Genesis.   
+-------------------------------------------------------------------------------------------------------  
 **Project Description**
 
 Genesis is a 'DNIF Open Source' project which aims at exhibiting a detailed process of ingesting large volumes of real-time data inside DNIF and performing operations on it and generating alerts. DNIF also serves as analytics tool to be able to query our data to look for a specific item or chain of events.  
