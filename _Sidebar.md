@@ -15,3 +15,5 @@
 > > > [Dynamic (Code Used)](https://github.com/dnif/SOC18-genesis/wiki/Dynamic)
 > > #### [Step 3: Identify key parameters of the datacollected on the dashboard by performing queries and data analysis](https://github.com/dnif/SOC18-genesis/wiki/Identify-key-parameters-of-the-datacollected-on-the-dashboard-by-performing-queries-and-data-analysis)
 > > #### [Step 4: Guideline for SMTP Configuration with DNIF](https://github.com/dnif/SOC18-genesis/wiki/Setup-SMTP-Configuration-with-DNIF-for-Alerts-Generation)
+#### Testing the Bruteforce Attack
+>#### 1.  [On SSH Server](https://github.com/dnif/SOC18-genesis/wiki/Bruteforce-on-SSH-server) 
