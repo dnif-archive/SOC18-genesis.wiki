@@ -131,6 +131,7 @@ Usual Activity log
 ![](http://i67.tinypic.com/1zd154x.png)
 
 Logs After Bruteforce Attack
+
 As we can see after Bruteforce attack we can see Multiple connection attempts are made within a second so by seeing the logs we can stop the Bruteforce attack by blocking the IP Address 192.168.1.3 or directing its request to reCAPTCHA page so that if a human made those attempts then we can provide the service to the user so that we can preserve Availability. Else if it is a computer-generated request then we can block it and prevent our SSH server.
 
 
