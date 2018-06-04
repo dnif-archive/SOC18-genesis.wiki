@@ -9,9 +9,10 @@ This protocol can be used as:
 •	It provides secure connection between client server so can be used for ftp as SFTP server.
 •	Managing server computer using Terminal commands.
 ## How SSH Works
+
 ![](http://i68.tinypic.com/mlm52.png)
  
-Setup SSH server in Linux
+## Setup SSH server in Linux
 In Linux following command are used for SSH to create SSH server:  
 1)	Start SSH service
 
